@@ -1,0 +1,10 @@
+supplier_id,supplier_name,country,region,ship_mode,planned_lead_time_days,planned_lt_sd_days
+SUP01,Ningbo Eastgate Manufacturing,China,Asia,Ocean,56,6.0
+SUP02,Saigon River Industries,Vietnam,Asia,Ocean,52,6.0
+SUP03,Busan Pacific Hardware,South Korea,Asia,Ocean,48,5.0
+SUP04,Rotterdam Marine Trade,Netherlands,Europe,Ocean,35,4.0
+SUP05,Hanse Technik,Germany,Europe,Ocean,38,4.0
+SUP06,Monterrey Industrial,Mexico,Mexico,Truck,14,3.0
+SUP07,Carolina Fastener Works,USA,USA,Truck,6,1.5
+SUP08,Ohio Valley Electric Supply,USA,USA,Truck,8,2.0
+SUP09,Gulf Coast Safety Products,USA,USA,Truck,7,2.0

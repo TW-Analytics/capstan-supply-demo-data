@@ -1,0 +1,120 @@
+sku,product_name,category,supplier_id,unit_cost,unit_price,case_pack,abc_class
+CS-0001,"Hex bolt, zinc 1/2 x 3 in (50 pk)",Fasteners & Hardware,SUP07,13.89,24.0,10,A
+CS-0002,Lag screw 3/8 x 4 in (50 pk),Fasteners & Hardware,SUP07,15.27,29.0,6,A
+CS-0003,Deck screw #10 x 3 in (5 lb),Fasteners & Hardware,SUP01,20.71,38.0,12,B
+CS-0004,Stainless wood screw #8 (100 pk),Fasteners & Hardware,SUP07,10.64,18.0,6,C
+CS-0005,Concrete anchor 3/8 in (25 pk),Fasteners & Hardware,SUP07,17.13,32.0,24,A
+CS-0006,Carriage bolt 3/8 x 6 in (25 pk),Fasteners & Hardware,SUP01,14.76,27.0,24,C
+CS-0007,Heavy-duty door hinge 4 in (pair),Fasteners & Hardware,SUP07,8.02,14.0,24,C
+CS-0008,Galvanized joist hanger 2x8,Fasteners & Hardware,SUP07,2.35,4.0,12,B
+CS-0009,Threaded rod 3/8 in x 6 ft,Fasteners & Hardware,SUP01,4.78,9.0,24,C
+CS-0010,Laminated padlock 2 in,Fasteners & Hardware,SUP07,7.01,12.0,10,A
+CS-0011,Gate latch kit,Fasteners & Hardware,SUP07,9.31,16.0,12,A
+CS-0012,Wire rope clip 1/4 in (10 pk),Fasteners & Hardware,SUP01,6.29,11.0,10,B
+CS-0013,"Cabinet pull, brushed nickel (10 pk)",Fasteners & Hardware,SUP07,12.08,22.0,12,A
+CS-0014,Shelf bracket 12 in (pair),Fasteners & Hardware,SUP07,4.84,8.0,6,A
+CS-0015,Nylon lock nut 1/2 in (100 pk),Fasteners & Hardware,SUP01,11.16,19.0,6,A
+CS-0016,Washer assortment kit,Fasteners & Hardware,SUP07,10.61,21.0,6,B
+CS-0017,Hasp and staple 4-1/2 in,Fasteners & Hardware,SUP07,5.49,9.0,6,C
+CS-0018,PEX tubing 1/2 in x 100 ft,Plumbing,SUP01,30.46,45.0,12,B
+CS-0019,PEX crimp ring 1/2 in (100 pk),Plumbing,SUP06,15.36,24.0,24,C
+CS-0020,Brass ball valve 3/4 in,Plumbing,SUP01,10.35,18.0,10,C
+CS-0021,PVC pipe sch 40 2 in x 10 ft,Plumbing,SUP06,10.75,16.0,6,B
+CS-0022,PVC elbow 2 in (10 pk),Plumbing,SUP01,6.91,12.0,10,A
+CS-0023,"Kitchen faucet, single handle",Plumbing,SUP06,80.04,119.0,1,B
+CS-0024,Toilet fill valve,Plumbing,SUP01,8.71,14.0,24,A
+CS-0025,Wax ring with bolts,Plumbing,SUP06,3.8,6.0,12,B
+CS-0026,Sump pump 1/3 HP,Plumbing,SUP01,95.83,149.0,1,C
+CS-0027,Water heater element 4500W,Plumbing,SUP06,12.61,22.0,24,A
+CS-0028,Supply line 3/8 x 20 in,Plumbing,SUP01,4.57,8.0,6,A
+CS-0029,Shower cartridge,Plumbing,SUP06,18.09,28.0,6,A
+CS-0030,Frost-free hose bib 12 in,Plumbing,SUP01,20.26,34.0,6,A
+CS-0031,Thread seal tape (10 pk),Plumbing,SUP06,5.94,9.0,10,A
+CS-0032,Drain snake 25 ft,Plumbing,SUP01,18.49,32.0,12,A
+CS-0033,P-trap kit 1-1/2 in,Plumbing,SUP06,7.07,11.0,6,A
+CS-0034,Pressure relief valve 3/4 in,Plumbing,SUP01,11.39,19.0,12,A
+CS-0035,NM-B cable 12/2 x 250 ft,Electrical,SUP08,104.21,165.0,1,C
+CS-0036,NM-B cable 14/2 x 250 ft,Electrical,SUP05,76.4,118.0,1,A
+CS-0037,GFCI outlet 20A,Electrical,SUP03,13.78,22.0,24,C
+CS-0038,Duplex outlet 15A (10 pk),Electrical,SUP08,9.78,16.0,6,B
+CS-0039,Single-pole switch (10 pk),Electrical,SUP05,9.4,14.0,10,C
+CS-0040,LED shop light 4 ft,Electrical,SUP03,25.13,39.0,24,A
+CS-0041,LED A19 bulb 60W eq (8 pk),Electrical,SUP08,10.06,15.0,12,B
+CS-0042,Circuit breaker 20A single-pole,Electrical,SUP05,5.82,9.0,10,A
+CS-0043,Weatherproof outlet cover,Electrical,SUP03,7.77,12.0,6,B
+CS-0044,Wire connector assortment,Electrical,SUP08,6.17,10.0,24,B
+CS-0045,Extension cord 12/3 x 50 ft,Electrical,SUP05,35.81,54.0,10,A
+CS-0046,Outdoor LED flood light,Electrical,SUP03,33.48,49.0,6,A
+CS-0047,Smart Wi-Fi switch,Electrical,SUP08,19.26,29.0,12,A
+CS-0048,Junction box 4 in (10 pk),Electrical,SUP05,11.35,17.0,12,B
+CS-0049,EMT conduit 3/4 in x 10 ft,Electrical,SUP03,6.82,11.0,12,B
+CS-0050,Electrical tape (10 pk),Electrical,SUP08,7.67,12.0,24,A
+CS-0051,"Surge protector, 8 outlet",Electrical,SUP05,18.2,26.0,10,A
+CS-0052,Garden hose 5/8 in x 75 ft,Outdoor & Garden,SUP02,25.16,42.0,10,A
+CS-0053,"Hose nozzle, 8 pattern",Outdoor & Garden,SUP06,6.68,11.0,12,A
+CS-0054,Oscillating sprinkler,Outdoor & Garden,SUP02,12.05,19.0,24,A
+CS-0055,Wheelbarrow 6 cu ft,Outdoor & Garden,SUP06,72.89,129.0,1,C
+CS-0056,Pruning shears,Outdoor & Garden,SUP02,11.37,18.0,24,B
+CS-0057,Leaf rake 24 in,Outdoor & Garden,SUP06,12.83,21.0,24,B
+CS-0058,Round-point shovel,Outdoor & Garden,SUP02,16.77,28.0,10,C
+CS-0059,Patio string lights 48 ft,Outdoor & Garden,SUP06,25.14,45.0,10,B
+CS-0060,Resin planter 16 in,Outdoor & Garden,SUP02,13.14,24.0,24,B
+CS-0061,Bird feeder,Outdoor & Garden,SUP06,13.21,22.0,10,A
+CS-0062,Solar path light (6 pk),Outdoor & Garden,SUP02,19.84,36.0,6,C
+CS-0063,Garden gloves (3 pk),Outdoor & Garden,SUP06,7.04,13.0,10,B
+CS-0064,Hose reel cart,Outdoor & Garden,SUP02,41.35,79.0,6,B
+CS-0065,Folding patio chair,Outdoor & Garden,SUP06,20.48,39.0,12,B
+CS-0066,Grill cover 58 in,Outdoor & Garden,SUP02,18.0,33.0,24,B
+CS-0067,Landscape fabric 4 x 100 ft,Outdoor & Garden,SUP06,17.45,29.0,10,B
+CS-0068,Expandable trellis,Outdoor & Garden,SUP02,9.88,17.0,12,B
+CS-0069,Poly tarp 10 x 20 ft,Storm Prep,SUP02,13.1,19.0,6,B
+CS-0070,Heavy-duty tarp 20 x 30 ft,Storm Prep,SUP03,39.8,64.0,6,A
+CS-0071,Portable generator 4500W,Storm Prep,SUP09,466.38,649.0,1,B
+CS-0072,Inverter generator 2200W,Storm Prep,SUP02,344.3,549.0,1,A
+CS-0073,"Sandbags, empty (25 pk)",Storm Prep,SUP03,14.81,22.0,24,B
+CS-0074,LED lantern,Storm Prep,SUP09,17.21,24.0,10,B
+CS-0075,Flashlight 1000 lm,Storm Prep,SUP02,12.26,19.0,6,A
+CS-0076,D batteries (12 pk),Storm Prep,SUP03,11.65,18.0,24,C
+CS-0077,Gas can 5 gal,Storm Prep,SUP09,18.19,27.0,12,B
+CS-0078,Plywood clips (20 pk),Storm Prep,SUP02,10.01,15.0,24,A
+CS-0079,Hand-crank weather radio,Storm Prep,SUP03,25.64,39.0,10,A
+CS-0080,Water container 7 gal,Storm Prep,SUP09,13.37,21.0,10,B
+CS-0081,Generator cord 25 ft,Storm Prep,SUP02,48.87,69.0,10,C
+CS-0082,Storm window film,Storm Prep,SUP03,23.52,34.0,12,C
+CS-0083,Duct tape (6 pk),Storm Prep,SUP09,18.98,28.0,24,A
+CS-0084,Emergency blanket (10 pk),Storm Prep,SUP02,10.48,16.0,12,B
+CS-0085,Ratchet strap set (4 pk),Storm Prep,SUP03,17.91,25.0,10,C
+CS-0086,Nitrile gloves (100 pk),Safety & PPE,SUP09,8.9,14.0,12,C
+CS-0087,Safety glasses (12 pk),Safety & PPE,SUP04,15.86,28.0,24,A
+CS-0088,"Hard hat, type I",Safety & PPE,SUP09,11.77,19.0,6,B
+CS-0089,Hi-vis vest (10 pk),Safety & PPE,SUP04,26.07,45.0,24,B
+CS-0090,N95 respirator (20 pk),Safety & PPE,SUP09,20.54,32.0,10,B
+CS-0091,Foam ear plugs (200 pk),Safety & PPE,SUP04,17.13,26.0,6,A
+CS-0092,Leather work gloves,Safety & PPE,SUP09,8.14,15.0,12,B
+CS-0093,"First aid kit, 50 person",Safety & PPE,SUP04,37.84,59.0,10,A
+CS-0094,Fire extinguisher 5 lb ABC,Safety & PPE,SUP09,29.98,54.0,10,C
+CS-0095,Safety cone 28 in,Safety & PPE,SUP04,10.23,17.0,24,A
+CS-0096,Fall protection harness,Safety & PPE,SUP09,64.36,119.0,1,B
+CS-0097,Spill kit 20 gal,Safety & PPE,SUP04,80.29,139.0,1,B
+CS-0098,Eye wash station,Safety & PPE,SUP09,48.61,89.0,6,A
+CS-0099,Knee pads,Safety & PPE,SUP04,13.6,24.0,12,A
+CS-0100,Caution tape 1000 ft,Safety & PPE,SUP09,8.86,14.0,10,A
+CS-0101,Welding gloves,Safety & PPE,SUP04,13.03,21.0,12,B
+CS-0102,Face shield,Safety & PPE,SUP09,10.89,18.0,10,A
+CS-0103,Dock line 5/8 in x 25 ft,Marine Supplies,SUP04,19.85,34.0,24,B
+CS-0104,Boat fender 8 x 20 in,Marine Supplies,SUP05,21.3,38.0,24,B
+CS-0105,Stainless cleat 8 in,Marine Supplies,SUP04,15.27,26.0,6,B
+CS-0106,"Marine battery, group 27",Marine Supplies,SUP05,111.4,169.0,1,C
+CS-0107,Bilge pump 1100 GPH,Marine Supplies,SUP04,32.83,59.0,10,B
+CS-0108,Fluke anchor 13 lb,Marine Supplies,SUP05,49.36,79.0,10,B
+CS-0109,"Life jacket, Type III",Marine Supplies,SUP04,31.43,49.0,24,B
+CS-0110,Marine grease 10 oz,Marine Supplies,SUP05,6.2,11.0,12,C
+CS-0111,Navigation light kit,Marine Supplies,SUP04,29.08,45.0,12,B
+CS-0112,Telescoping boat hook,Marine Supplies,SUP05,23.48,39.0,24,A
+CS-0113,Bimini top,Marine Supplies,SUP04,163.77,289.0,1,C
+CS-0114,Marine sealant 3 oz,Marine Supplies,SUP05,8.64,16.0,24,A
+CS-0115,Fuel filter / water separator,Marine Supplies,SUP04,22.35,36.0,6,B
+CS-0116,Stainless shackle 3/8 in,Marine Supplies,SUP05,8.61,14.0,10,A
+CS-0117,Hull cleaner 1 gal,Marine Supplies,SUP04,18.08,29.0,10,B
+CS-0118,Throwable cushion,Marine Supplies,SUP05,19.18,32.0,24,A
+CS-0119,Dock bumper 36 in,Marine Supplies,SUP04,28.55,44.0,12,A
